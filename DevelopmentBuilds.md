@@ -48,8 +48,8 @@ OpenJDK Build Targets
 
 Following OpenJDK `make` targets can be run repeatably in configured shell:
 
- - `make`: default target that will build `exploded-image` in `ojdkbuild/java-1.8.0-openjdk/build/windows-x86_64-normal-server-(release|debug)/jdk` directory
+ - `make`: default target that will build `exploded-image` in `ojdkbuild/build/java-1.8.0-openjdk/windows-x86_64-normal-server-(release|debug)/jdk` directory
  - `make clean`: cleans all OpenJDK build artifacts; OpenJDK build dependencies that were built by the `nmake` will be left intact
- - `make images`: build OpenJDK and bundle `jdk` image in `ojdkbuild/java-1.8.0-openjdk/build/windows-x86_64-normal-server-(release|debug)/images/j2sdk-image` directory
+ - `make images`: build OpenJDK and bundle `jdk` image in `ojdkbuild/build/java-1.8.0-openjdk/windows-x86_64-normal-server-(release|debug)/images/j2sdk-image` directory
  - `make all`: build jdk image and additionally generate apidocs for  it
 
