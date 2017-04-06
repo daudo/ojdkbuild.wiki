@@ -17,31 +17,45 @@ Prerequisites
 Process
 -------
 
-1) In terminal emulator in `ojdkbuild` root directory run the following script to setup the development environment:
+_Note: to build 32-bit binaries and/or `jdk9` it may be convenient to checkout all modules using `git submodule update --init`_
 
-    devshell.bat
+1) In terminal emulator in `ojdkbuild` root directory run the following to setup the development environment for `jdk8-x86_64` builds:
+
+    ```
+    call "resources/scripts/set-compile-env-vs10-x86_64.bat"
+    ```
     
-2) Go to the `build` directory and cleanup possible existing build artifacts. Note that build artifacts of OpenJDK itself won't be cleaned up by this command - they be deleted later during `openjdk` nmake target.
+2) Go to `build` directory and cleanup possible existing build artifacts:
 
-    cd build
+    ```
+    cd build    
     creset
+    ```
 
 3) Configure overall CMake project (that contains OpenJDK and dependencies) specifying `DEV_MODE` option:
 
-     cmake ../src/java-1.8.0-openjdk -Dopenjdk_DEV_MODE=ON
+    ```
+    cmake ../src/java-1.8.0-openjdk -Dopenjdk_DEV_MODE=ON
+    ```
 
 4) Run default `nmake` target to build all the dependencies (FreeType, NSS etc):
 
-     nmake
+    ```
+    nmake
+    ```
 
-5) Run `openjdk` target. In development mode this target will clean old build artifacts and will run `configure` for OpenJDK, but won't run `make`:
+5) Run `openjdk` target. In development mode this target will run `configure` for OpenJDK, but won't run `make`:
 
+    ```
     nmake openjdk
+    ```
 
 6) Now `bash` command line with configured OpenJDK build environment is provided to the user:
 
+    ```
     uname -a
     > CYGWIN_NT-6.2-WOW64 WIN-QBOE15UKBPJ 1.7.17(0.262/5/3) 2012-10-19 14:39 i686 Cygwin
+    ```
 
 OpenJDK Build Targets
 ---------------------
