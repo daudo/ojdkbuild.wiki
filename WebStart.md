@@ -1,1 +1,3 @@
-TODO
+Beginning with version 8u151, OpenJDK 8 Windows installer includes an additional component - [Web Start deployment protocol](https://en.wikipedia.org/wiki/Java_Web_Start) implementation based on [IcedTea-Web open-source project](https://icedtea.classpath.org/wiki/IcedTea-Web).
+
+[IcedTea bugtracker](https://icedtea.classpath.org/bugzilla/index.cgi) or [GitHub bugtracker](https://github.com/ojdkbuild/ojdkbuild/issues) may be used to report issues with Web Start on Windows. Please include the appropriate details about the problematic Web Start application from `%LOCALAPPDATA%\RedHat\java-1.8.0-openjdk-[version]\webstart\javaws_last_log.txt` log file.
