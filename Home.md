@@ -1,8 +1,8 @@
-Welcome to this **fork** of the ojdkbuild wiki! 
+Welcome to this ojdkbuild wiki **fork**! 
 
 Please see the list of the available wiki pages on the right.
 
-Compared to the original repository, there are some of small changes/improvements. Some of them have been merged into the original repository, some not.
+Compared to the [original repository](https://github.com/ojdkbuild/ojdkbuild), there are a couple or changes/improvements. Some of them have been merged into the original repository, some not.
 
 Notable "extra" stuff that hasn't been merged (yet):
 
