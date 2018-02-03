@@ -36,7 +36,7 @@ Process - OpenJDK8
     creset
     ```
 
-3) Configure overall CMake project (that contains OpenJDK and dependencies) specifying the `openjdk_32-BIT` option:
+3) Configure overall CMake project (that contains OpenJDK and dependencies) specifying the `openjdk_32_BIT` option:
 
     ```
     cmake ../src/java-1.8.0-openjdk -Dopenjdk_32_BIT=ON -Dopenjdk_ENABLE_OPENJFX=ON -Dopenjdk_BOOTSTRAP_BUILD=ON 
@@ -79,7 +79,7 @@ Process - OpenJDK9
     creset
     ```
 
-3) Configure overall CMake project (that contains OpenJDK and dependencies) specifying the `openjdk_32-BIT` option:
+3) Configure overall CMake project (that contains OpenJDK and dependencies) specifying the `openjdk_32_BIT` option:
 
     ```
     cmake ../src/java-9-openjdk -Dopenjdk_32_BIT=ON -Dopenjdk_ENABLE_OPENJFX=ON -Dopenjdk_BOOTSTRAP_BUILD=ON
@@ -134,7 +134,7 @@ Optionally, you can also use the following helper scripts in the `ojdkbuild` roo
     mkdir build || exit /b 1
     pushd build || exit /b 1
 
-    cmake "%OJDKBUILD_DIR%/src/java-1.8.0-openjdk" -Dopenjdk_ENABLE_OPENJFX=ON -Dopenjdk_32-BIT=ON -G "NMake Makefiles" || exit /b 1
+    cmake "%OJDKBUILD_DIR%/src/java-1.8.0-openjdk" -Dopenjdk_ENABLE_OPENJFX=ON -Dopenjdk_32_BIT=ON -G "NMake Makefiles" || exit /b 1
     nmake zip VERBOSE=1 || exit /b 1
     
     popd || exit /b 1
@@ -166,7 +166,7 @@ Optionally, you can also use the following helper scripts in the `ojdkbuild` roo
     mkdir build || exit /b 1
     pushd build || exit /b 1
 
-    cmake "%OJDKBUILD_DIR%/src/java-9-openjdk" -Dopenjdk_ENABLE_OPENJFX=ON -Dopenjdk_32-BIT=ON -G "NMake Makefiles" || exit /b 1
+    cmake "%OJDKBUILD_DIR%/src/java-9-openjdk" -Dopenjdk_ENABLE_OPENJFX=ON -Dopenjdk_32_BIT=ON -G "NMake Makefiles" || exit /b 1
     nmake zip VERBOSE=1 || exit /b 1
     
     popd || exit /b 1
