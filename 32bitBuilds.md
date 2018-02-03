@@ -39,7 +39,7 @@ Process - OpenJDK8
 3) Configure overall CMake project (that contains OpenJDK and dependencies) specifying the `openjdk_32-BIT` option:
 
     ```
-    cmake ../src/java-1.8.0-openjdk -Dopenjdk_32-BIT=ON -Dopenjdk_ENABLE_OPENJFX=ON -Dopenjdk_BOOTSTRAP_BUILD=ON 
+    cmake ../src/java-1.8.0-openjdk -Dopenjdk_32_BIT=ON -Dopenjdk_ENABLE_OPENJFX=ON -Dopenjdk_BOOTSTRAP_BUILD=ON 
     ```
 
     If you don't want to include OpenJFX in your builds, you can omit the `openjdk_ENABLE_OPENJFX` option.
@@ -54,7 +54,10 @@ Process - OpenJDK8
 
     ```
     nmake zip
+    nmake openjfx_zip
     ```
+ 
+   If you haven't included the OpenJFX build flag in step 3, you can omit the `nmake openjfx_zip` line.
 
 6) Once the last step has been successfully finished, you'll find the build results in the `ojdkbuild/dist` directory
 
@@ -79,7 +82,7 @@ Process - OpenJDK9
 3) Configure overall CMake project (that contains OpenJDK and dependencies) specifying the `openjdk_32-BIT` option:
 
     ```
-    cmake ../src/java-9-openjdk -Dopenjdk_32-BIT=ON -Dopenjdk_ENABLE_OPENJFX=ON -Dopenjdk_BOOTSTRAP_BUILD=ON
+    cmake ../src/java-9-openjdk -Dopenjdk_32_BIT=ON -Dopenjdk_ENABLE_OPENJFX=ON -Dopenjdk_BOOTSTRAP_BUILD=ON
     ```
 
     If you don't want to include OpenJFX in your builds, you can omit the `openjdk_ENABLE_OPENJFX` option.
@@ -94,7 +97,10 @@ Process - OpenJDK9
 
     ```
     nmake zip
+    nmake openjfx_zip
     ```
+
+   If you haven't included the OpenJFX build flag in step 3, you can omit the `nmake openjfx_zip` line.
 
 6) Once the last step has been successfully finished, you'll find the build results in the `ojdkbuild/dist` directory
 
