@@ -50,10 +50,11 @@ Process - OpenJDK8
     nmake
     ```
 
-5) Run `zip` target. This will build the project and produce compressed OpenJDK images:
+5) Run `zip` targets. This will build the project and produce compressed OpenJDK images:
 
     ```
     nmake zip
+    nmake zip_jre
     nmake openjfx_zip
     ```
  
@@ -93,10 +94,11 @@ Process - OpenJDK9
     nmake
     ```
 
-5) Run `zip` target. This will build the project and produce compressed OpenJDK images:
+5) Run `zip` targets. This will build the project and produce compressed OpenJDK images:
 
     ```
     nmake zip
+    nmake zip_jre
     nmake openjfx_zip
     ```
 
@@ -136,6 +138,8 @@ Optionally, you can also use the following helper scripts in the `ojdkbuild` roo
 
     cmake "%OJDKBUILD_DIR%/src/java-1.8.0-openjdk" -Dopenjdk_ENABLE_OPENJFX=ON -Dopenjdk_32_BIT=ON -G "NMake Makefiles" || exit /b 1
     nmake zip VERBOSE=1 || exit /b 1
+    nmake zip_jre VERBOSE=1 || exit /b 1
+    nmake openjfx_jre VERBOSE=1 || exit /b 1
     
     popd || exit /b 1
     echo OJDKBUILD32_FINISH_SUCCESS
@@ -168,6 +172,8 @@ Optionally, you can also use the following helper scripts in the `ojdkbuild` roo
 
     cmake "%OJDKBUILD_DIR%/src/java-9-openjdk" -Dopenjdk_ENABLE_OPENJFX=ON -Dopenjdk_32_BIT=ON -G "NMake Makefiles" || exit /b 1
     nmake zip VERBOSE=1 || exit /b 1
+    nmake zip_jre VERBOSE=1 || exit /b 1
+    nmake openjfx_jre VERBOSE=1 || exit /b 1
     
     popd || exit /b 1
     echo OJDKBUILD32_FINISH_SUCCESS
