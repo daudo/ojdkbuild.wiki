@@ -8,6 +8,6 @@ Notable "extra" stuff that hasn't been merged (yet):
 
 * "easier" [32bit builds](32bitBuilds)
 * optional: JRE can be packaged seperately
-* optional: all cores are used during building
+* optional: all available cores are used during building
 
 
