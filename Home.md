@@ -6,7 +6,7 @@ Compared to the original repository, there are some of small changes/improvement
 
 Notable "extra" stuff that hasn't been merged (yet):
 
-* "easier" 32bit builds [[32bit builds]]
+* "easier" [[32bitBuilds]]
 * optional: JRE can be packaged seperately
 * optional: all cores are used during building
 
