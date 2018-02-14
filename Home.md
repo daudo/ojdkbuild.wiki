@@ -7,8 +7,7 @@ Compared to the [original repository](https://github.com/ojdkbuild/ojdkbuild), t
 Notable "extra" stuff that hasn't been merged (yet):
 
 * "easier" [32bit builds](32bitBuilds)
-* optional: JRE can be packaged seperately
-  use the `nmake zip_jre` build target
+* optional: JRE can be packaged seperately using the `nmake zip_jre` build target
 * optional: all available cores are used during building
 
 
